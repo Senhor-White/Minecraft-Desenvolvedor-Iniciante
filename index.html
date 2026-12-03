@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+<link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/home.css" type="text/css">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minecraft - Desenvolvedor - Iniciante</title>
+
+  <style>
+    /* Declarar fontes primeiro */
+    @font-face {
+      font-family: "MinecraftBasica";
+      src: url("assets/fonts/MinecraftTen-VGORe.ttf") format("truetype");
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "MinecraftRegular";
+      src: url("assets/fonts/MinecraftRegular-Bmg3.otf") format("truetype");
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* Usar depois */
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+
+    #cabecalho-principal {
+      font-family: "MinecraftBasica", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100px;
+      margin: 0px;
+    }
+
+    #secao-boas-vindas {
+      font-family: "MinecraftBasica", Arial, sans-serif;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    .texto-introducao {
+      font-family: "MinecraftRegular", Arial, sans-serif;
+      display: flex;
+    }
+  </style>
+</head>
+<body>
+<div class="nav-container">
+  <ul class="nav-list">
+
+    <li class="nav-item">
+      <a href="/react/" class="nav-link">
+        <button class="nav-button btn-script-learn">
+          <img src="assets/images/redstone_po.png" alt="Steve com Redstone" style="block-size: 50px;">
+          <p style="font-family: MinecraftBasica;">Aprender JSON</p>
+        </button>
+      </a>
+    </li>
+
+    <li class="nav-item">
+      <a href="https://learn.microsoft.com/en-us/minecraft/creator/?view=minecraft-bedrock-stable" class="nav-link">
+        <button class="nav-button">
+          <img src="assets/images/minecraft_livro.png" alt="Livro de documentação do Minecraft" style="block-size: 50px;">
+          <p style="font-family: MinecraftBasica;">Docs minecraft</p>
+        </button>
+      </a>
+    </li>
+
+  </ul>
+</div>
+
+  <div id="cabecalho-principal">
+    <h1>Minecraft - Desenvolvedor - Iniciante</h1>
+  </div>
+
+  <div id="aviso-inicial">
+    <h3 align="center" style="border-radius: 10px; background-color: black; color: aliceblue; background-size: auto;">Aviso: leia antes de prosseguir!</h3>
+  </div>
+
+  <div id="secao-boas-vindas">
+    <p align="center" style="font-family: MinecraftRegular; background-color: black; border-radius: 40px; color: aliceblue;">Neste guia, vou te ajudar a começar a criar seus próprios addons. E, acredite, isso não é nenhum bicho de sete cabeças — é mais simples do que você imagina!</p>
+  </div>
+
+  <div class="galeria-demonstracao">
+    <img class="imagem-demonstracao-1" src="assets/images/minecraft_demo1.png" alt="Tela de demonstração de Addon do Minecraft 1">
+    <img class="imagem-demonstracao-2" src="assets/images/imagem_demo2.png" alt="Tela de demonstração de Addon do Minecraft 2">
+  </div>
+  
+  <div class="container-icone-decorativo">
+    <img class="icone-decorativo" src="assets/images/minecraft_simbolo_preto.png" alt="Símbolo Preto do Minecraft">
+  </div>
+
+  <p class="texto-introducao">Quer fazer igual às imagens ao lado? Dê uma olhada no nosso tutorial introdutório.</p>
+
+</body>
+</html>

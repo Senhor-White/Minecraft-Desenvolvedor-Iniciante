@@ -1,0 +1,378 @@
+#aviso-inicial {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 90px;
+    margin: 20px auto;
+    width: 80%;
+    background: linear-gradient(135deg, #1f1c2c, #928DAB);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    color: #fff;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-container {
+    margin: 0;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+    top: 0;
+    left: 0;
+    align-content: center;
+}
+
+.nav-list {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    padding: 30px;
+    border-radius: 20px;
+    gap: 20px;
+    width: 90%;
+    margin: 20px auto;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+body {
+    background-color: #121212;
+    background-image: radial-gradient(circle at top right, #2b3a2a, #121212);
+    color: #eaeaea;
+    margin: 0px;
+    padding-top: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav-link {
+    border-radius: 15px;
+    background: transparent;
+    display: block;
+    align-content: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+ul.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    align-content: center;
+}
+
+.nav-list li {
+    list-style: none;
+}
+
+.nav-list li::marker {
+    content: "";
+}
+
+.galeria-demonstracao {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    padding: 30px;
+    border-radius: 20px;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    width: 80%;
+    height: auto;
+    margin: 40px auto;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.imagem-demonstracao-1 {
+    border-radius: 15px;
+    height: 200px;
+    display: flex;
+    margin: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+}
+
+.imagem-demonstracao-1:hover {
+    transform: scale(1.05);
+}
+
+.imagem-demonstracao-2 {
+    border-radius: 15px;
+    height: 200px;
+    display: flex;
+    margin: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+}
+
+.imagem-demonstracao-2:hover {
+    transform: scale(1.05);
+}
+
+.imagem-demonstracao-3 {
+    margin: auto;
+    justify-content: center;
+}
+
+.container-icone-decorativo {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    padding: 50px;
+    border-radius: 40px;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.02);
+    width: 20%;
+    height: 200px;
+    margin: 40px auto;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+    animation: shadowPulseGrey 10s linear infinite;
+}
+
+.icone-decorativo {
+    height: 80px;
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
+}
+
+.texto-introducao {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.2);
+    width: 60%;
+    margin: 20px auto;
+    font-size: 1.5rem;
+    font-weight: 500;
+    animation: pulseTextGreen 10s linear infinite;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@keyframes pulseTextGreen {
+    0% { color: #4ade80; text-shadow: 0 0 10px rgba(74, 222, 128, 0.5); }
+    50% { color: #22c55e; text-shadow: 0 0 20px rgba(34, 197, 94, 0.8); }
+    100% { color: #4ade80; text-shadow: 0 0 10px rgba(74, 222, 128, 0.5); }
+}
+
+@keyframes shadowPulseGrey {
+    0% { box-shadow: inset 0 0 20px rgba(255,255,255,0.05); }
+    50% { box-shadow: inset 0 0 40px rgba(255,255,255,0.1); }
+    100% { box-shadow: inset 0 0 20px rgba(255,255,255,0.05); }
+}
+
+.nav-item, .nav-item-secondary {
+    display: flex;
+    margin: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-nav-large {
+    border-radius: 20px;
+    width: 100%;
+}
+
+.nav-button {
+    border-radius: 15px;
+    width: 100%;
+    min-width: 150px;
+    padding: 15px;
+    background: linear-gradient(145deg, #2a2a2a, #1e1e1e);
+    box-shadow: 5px 5px 10px #111111, -5px -5px 10px #333333;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-button:hover {
+    background: linear-gradient(145deg, #1e1e1e, #2a2a2a);
+    box-shadow: inset 5px 5px 10px #111111, inset -5px -5px 10px #333333;
+    color: #4ade80;
+}
+
+.nav-button img {
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.nav-button:hover img {
+    transform: scale(1.1);
+}
+
+.nav-link-secondary {
+    text-decoration: none;
+}
+
+/* Modificações extras para modernizar outros elementos baseados nas classes vistas */
+#secao-boas-vindas p {
+    font-family: "MinecraftRegular", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgba(0, 0, 0, 0.4) !important;
+    border-radius: 20px !important;
+    padding: 20px;
+    width: 70%;
+    margin: 20px auto;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+#cabecalho-principal h1 {
+    color: #4ade80;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+    font-size: 3rem;
+}
+
+@media (max-width: 768px) {
+    body {
+        box-sizing: border-box;
+        padding: 12px !important;
+    }
+
+    body *,
+    body *::before,
+    body *::after {
+        box-sizing: border-box;
+    }
+
+    .nav-list {
+        width: 100%;
+        padding: 12px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .nav-item {
+        flex: 1 1 150px;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .nav-link,
+    .nav-button {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .nav-button {
+        height: 100%;
+        padding: 12px;
+    }
+
+    .nav-button p {
+        margin: 0;
+        overflow-wrap: anywhere;
+        text-align: center;
+    }
+
+    #cabecalho-principal {
+        height: auto;
+        min-height: 100px;
+        padding: 16px 8px;
+    }
+
+    #cabecalho-principal h1 {
+        font-size: clamp(1.5rem, 7vw, 2.25rem);
+        line-height: 1.25;
+        overflow-wrap: anywhere;
+        text-align: center;
+    }
+
+    #aviso-inicial {
+        width: 100%;
+        height: auto;
+        min-height: 72px;
+        padding: 12px;
+    }
+
+    #aviso-inicial h3 {
+        margin: 0;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    #secao-boas-vindas p {
+        width: 100%;
+        padding: 16px;
+        font-size: clamp(1rem, 4vw, 1.15rem);
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+    .galeria-demonstracao {
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .imagem-demonstracao-1,
+    .imagem-demonstracao-2 {
+        display: block;
+        width: 100%;
+        max-width: 560px;
+        height: auto;
+        margin: 0;
+        object-fit: contain;
+    }
+
+    .container-icone-decorativo {
+        width: 100%;
+        max-width: 360px;
+        height: auto;
+        min-height: 120px;
+        padding: 24px;
+    }
+
+    .icone-decorativo {
+        max-width: 100%;
+        height: 80px;
+        object-fit: contain;
+    }
+
+    .texto-introducao {
+        width: 100%;
+        padding: 18px;
+        font-size: clamp(1rem, 4vw, 1.25rem);
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 380px) {
+    body {
+        padding: 8px !important;
+    }
+
+    .nav-list {
+        padding: 8px;
+        gap: 8px;
+    }
+
+    .nav-button {
+        gap: 8px;
+        padding: 10px 8px;
+    }
+
+    #cabecalho-principal h1 {
+        font-size: clamp(1.35rem, 7vw, 1.7rem);
+    }
+}
